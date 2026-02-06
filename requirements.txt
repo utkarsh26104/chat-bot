@@ -1,0 +1,8 @@
+langchain-ollama
+python-dotenv
+gradio
+langchain_google_genai
+google.generativeai
+langsmith
+langchain_community
+PyPDF
